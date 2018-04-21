@@ -43,7 +43,7 @@ Treemap                    | Graph-based View
 :-------------------------:|:-----------------------:
 ![](gitview-treemap.png)                      | ![](gitview-graph.png)
 
-Some visual characteristics are used to represent the status of each file or directory. Being them:
+Some visual characteristics are used to represent the status of each file and directory. Being them:
 
 - The color;
 - the opacity; and
@@ -57,7 +57,7 @@ Treemap Legend          | Graph-based View Legend
 :----------------------:|:----------------------------:
 ![](treemap-leg.png)    | ![](graph-leg.png)
 
-The above legends are also available by clicking the **?** button.
+The above legends are also available by clicking the **?** button of the interface.
 
 ## Opacity
 
@@ -66,6 +66,8 @@ In addition to color, the opacity is also used to highlight changed files or dir
 On the Treemap          | On the Graph-based view
 :----------------------:|:----------------------------:
 ![](treemap-opacity.png)| ![](graph-opacity.png)
+
+All unmodified files and directories have a reduced opacity to highlight changed files and directories. In case of the treemap, as a treemap consist of overlapping rectangles, the reduced opacity creates a gradient from the root directory to unmodified files.
 
 ## Size
 
@@ -80,3 +82,5 @@ See the figures below for examples of nodes with different sizes.
 On the Treemap          | On the Graph-based view
 :----------------------:|:----------------------------:
 ![](treemap-size.png)   | ![](graph-size.png)
+
+Its important to note the difference in the calculation of the weight of a directory and the weight of a file. For directories the amount of additions, modifications and deletions are from files and for files are from lines.
