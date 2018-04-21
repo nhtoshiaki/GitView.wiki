@@ -49,3 +49,34 @@ Some visual characteristics are used to represent the status of each file or dir
 - the opacity; and
 - the size.
 
+## Color
+
+The colors are used to represent the *status* of a file or directory. Each *status* is represent by a color as ilustrated below:
+
+Treemap Legend          | Graph-based View Legend
+:----------------------:|:----------------------------:
+![](treemap-leg.png)    | ![](graph-leg.png)
+
+The above legends are also available by clicking the **?** button.
+
+## Opacity
+
+In addition to color, the opacity is also used to highlight changed files or directories. See an example in the figure below.
+
+On the Treemap          | On the Graph-based view
+:----------------------:|:----------------------------:
+![](treemap-opacity.png)| ![](graph-opacity.png)
+
+## Size
+
+The size is used to represent the amount of changes made to a file or directory.
+
+For each node a sum of all aditions, modifications and deletions is used to define your weight. The weight of each directory is propagated throughout the directory hierarchy, i.e., each directory has a weight corresponding to the sum of its weight with the weights of all its children.
+
+Then a quadratic scale is used to calculate the size of the node based on your weight.
+
+See the figures below for examples of nodes with different sizes.
+
+On the Treemap          | On the Graph-based view
+:----------------------:|:----------------------------:
+![](treemap-size.png)   | ![](graph-size.png)
