@@ -24,6 +24,7 @@ A file may be in one of the following states:
 - **Unmodified:** No changes were made;
 - **Added:** The file is new in the repository;
 - **Modified:** The content of the file has been modified;
+- **Moved:** The file has been renamed or moved to another directory
 - **Deleted:** The file no longer exists in the repository.
 
 A non-binary modified file may also have lines in the following states:
