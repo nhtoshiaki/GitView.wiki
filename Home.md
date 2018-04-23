@@ -76,7 +76,7 @@ The size is used to represent the amount of changes made to a file or directory.
 
 For each node a sum of all aditions, modifications and deletions is used to define your weight. The weight of each directory is propagated throughout the directory hierarchy, i.e., each directory has a weight corresponding to the sum of its weight with the weights of all its children.
 
-Then a quadratic scale is used to calculate the size of the node based on your weight.
+Then a square root scale is used to calculate the size of the node based on your weight.
 
 See the figures below for examples of nodes with different sizes.
 
